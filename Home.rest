@@ -1,0 +1,8 @@
+VPlusRCVPrimeEqualsVcc
+======================
+
+Basics of circuit analysis.
+
+|VPlusRCVPrimeEqualsVcc|
+
+.. |VPlusRCVPrimeEqualsVcc| image:: https://chart.apis.google.com/chart?cht=tx&chl=V%2BR\,C\,V^\prime=V_{cc}
